@@ -1,6 +1,6 @@
 # Edit D and MAIL, then run: python3 build.py
 import json
-D="https://www.YOURDOMAIN.com/"
+D="https://checkersonline.github.io/"
 def h2(t,*p): return f"<h2>{t}</h2>"+"".join(x if x.startswith("<") else f"<p>{x}</p>" for x in p)
 def ul(*i): return "<ul>"+"".join(f"<li>{x}</li>" for x in i)+"</ul>"
 HOME=("<p>Play classic checkers online right in your browser, with no downloads, no sign-ups and no waiting. Challenge our computer AI across multiple difficulty levels, share your screen for a 2-player pass-and-play match, or send a private link to play online with a friend.</p><p>Checkers (also known as English draughts in the UK) is a timeless two-player strategy board game played on the dark squares of an 8×8 board. Jump your opponent’s pieces, crown your kings, and capture or block every opposing checker to win.</p>"
